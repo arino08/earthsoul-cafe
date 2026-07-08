@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #FAF7F2;
+  --ink: #2A2621;
+  --brand: #606C38;
+  --brand-light: #8B9565;
+  --sage: #A9B18F;
+  --warm: #DDA15E;
+  --terra: #BC6C25;
+}
+
+@theme inline {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif), ui-serif, Georgia, serif;
+}
+
+::selection {
+  background: var(--brand);
+  color: var(--cream);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+.font-serif {
+  font-family: var(--font-serif), ui-serif, Georgia, serif;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.js-split {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .js-split {
+    opacity: 1;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+.leaf-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 10 C25 25 15 35 20 50 C25 65 40 65 40 50 C40 65 55 65 60 50 C65 35 55 25 40 10Z' fill='none' stroke='%23606C38' stroke-width='0.5' opacity='0.05'/%3E%3C/svg%3E");
+}
